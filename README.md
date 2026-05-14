@@ -1,6 +1,8 @@
 # Paragon Stand Extention Stem
 
 Parametric OpenSCAD model for a paragon stand extension stem.
+<img width="742" height="608" alt="image" src="https://github.com/user-attachments/assets/a0ff62c0-0048-4838-a38d-3c8a99715417" />
+
 
 This model depends on `BOSL2` and expects `include <BOSL2/std.scad>` to resolve in the OpenSCAD library path.
 
